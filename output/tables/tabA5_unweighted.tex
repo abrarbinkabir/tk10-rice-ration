@@ -1,0 +1,21 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{4}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+                &\multicolumn{1}{c}{First stage}&\multicolumn{1}{c}{Total rice}&\multicolumn{1}{c}{Total rice, Nov-Jan}&\multicolumn{1}{c}{Market rice}\\
+\midrule
+Beneficiary X exposure month&    0.543\sym{***}&                  &                  &                  \\
+                &  (0.096)         &                  &                  &                  \\
+\addlinespace
+Ration rice in the home&                  &    0.002         &    0.010         &   -0.674\sym{***}\\
+                &                  &  (0.131)         &  (0.190)         &  (0.245)         \\
+\midrule
+First-stage F   &     31.8         &                  &                  &                  \\
+Kleibergen-Paap F&                  &     31.8         &     17.2         &     31.8         \\
+p-value, fully additional&                  &    0.000         &    0.000         &    0.000         \\
+Outcome mean    &    0.064         &    2.826         &    2.785         &    1.491         \\
+Observations    &    5,604         &    5,604         &    1,178         &    5,604         \\
+\bottomrule
+\end{tabular}
+}

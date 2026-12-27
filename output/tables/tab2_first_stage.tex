@@ -1,0 +1,19 @@
+{
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\begin{tabular}{l*{5}{c}}
+\toprule
+                &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}\\
+                &\multicolumn{1}{c}{Programme rice}&\multicolumn{1}{c}{Any programme rice}&\multicolumn{1}{c}{Nov-Jan}&\multicolumn{1}{c}{Late March added}&\multicolumn{1}{c}{Group by month FE}\\
+\midrule
+Beneficiary X exposure month&    0.562\sym{***}&    0.221\sym{***}&    0.614\sym{***}&                  &    0.565\sym{***}\\
+                &  (0.102)         &  (0.038)         &  (0.131)         &                  &  (0.100)         \\
+\addlinespace
+Beneficiary X exposure month, late March added&                  &                  &                  &    0.511\sym{***}&                  \\
+                &                  &                  &                  &  (0.076)         &                  \\
+\midrule
+F statistic     &     30.5         &     34.0         &     21.9         &     45.7         &     31.6         \\
+Outcome mean    &    0.064         &    0.025         &    0.137         &    0.064         &    0.064         \\
+Observations    &    5,604         &    5,604         &    1,178         &    5,604         &    5,604         \\
+\bottomrule
+\end{tabular}
+}
