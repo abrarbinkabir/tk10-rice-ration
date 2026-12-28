@@ -1,6 +1,6 @@
 # Is In-Kind Food Aid Treated Like Cash? Evidence from Bangladesh's Tk 10 Rice Program
 
-This paper tests whether households treat the rice sold through Bangladesh's Food Friendly Programme like a cash transfer. It uses the timing of survey interviews relative to ration sales in the 2018-19 Bangladesh Integrated Household Survey to estimate how much ration rice adds to the rice a household eats.
+Bangladesh's Food Friendly Programme sells poor rural households 30 kg of rice a month at Tk 10 per kg during set months of the year. This paper tests whether households treat this ration like a cash transfer or eat more rice because of it. Interview timing relative to ration sales in the 2018-19 Bangladesh Integrated Household Survey serves as an instrument for having ration rice at home.
 
 ## Structure
 
